@@ -1,0 +1,5 @@
+smartLogi:
+  services:
+    postgres:
+      container: smartLogi_postgres_db
+      image: postgres:13
